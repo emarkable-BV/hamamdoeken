@@ -51,23 +51,23 @@
             "show_divider": false
           }
         },
-        "link_list_BzjcyB": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Privacy & voorwaarden",
-            "heading_size": "h6",
-            "menu": "beveiliging",
-            "width": 17,
-            "open_default_collapsible_tab": false,
-            "show_divider": false
-          }
-        },
         "link_list_TN94bj": {
           "type": "link_list",
           "settings": {
             "heading": "Keuzehulp & advies",
             "heading_size": "h6",
             "menu": "footer",
+            "width": 17,
+            "open_default_collapsible_tab": false,
+            "show_divider": false
+          }
+        },
+        "link_list_BzjcyB": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Privacy & voorwaarden",
+            "heading_size": "h6",
+            "menu": "beveiliging",
             "width": 17,
             "open_default_collapsible_tab": false,
             "show_divider": false
@@ -102,8 +102,8 @@
         "footer-3",
         "025c08b7-b131-45af-8214-e5c1828a0c29",
         "footer-1",
-        "link_list_BzjcyB",
         "link_list_TN94bj",
+        "link_list_BzjcyB",
         "html_WnVYNU",
         "empty_column_4XUjhQ",
         "logo_qkW7Ef"

@@ -56,7 +56,7 @@
           "settings": {
             "heading": "Keuzehulp & advies",
             "heading_size": "h6",
-            "menu": "footer",
+            "menu": "footer-keuzehulp-advies",
             "width": 17,
             "open_default_collapsible_tab": false,
             "show_divider": false

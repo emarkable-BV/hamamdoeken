@@ -34,7 +34,7 @@
           "settings": {
             "heading": "Shop",
             "heading_size": "h6",
-            "menu": "shop",
+            "menu": "footer-shop",
             "width": 15,
             "open_default_collapsible_tab": false,
             "show_divider": false
@@ -43,9 +43,9 @@
         "footer-1": {
           "type": "link_list",
           "settings": {
-            "heading": "Mijn account",
+            "heading": "Klantenservice",
             "heading_size": "h6",
-            "menu": "mijn-account",
+            "menu": "footer-klantenservice",
             "width": 17,
             "open_default_collapsible_tab": false,
             "show_divider": false
@@ -65,7 +65,7 @@
         "link_list_TN94bj": {
           "type": "link_list",
           "settings": {
-            "heading": "Service & advies",
+            "heading": "Keuzehulp & advies",
             "heading_size": "h6",
             "menu": "footer",
             "width": 17,

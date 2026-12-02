@@ -11,5 +11,40 @@
   "context": {
     "market": "belgie"
   },
-  "current": {}
+  "current": {
+    "free_shipping_message": "Nog {{amount}} tot gratis verzending naar een Post NL-punt",
+    "free_shipping_limit": "100",
+    "color_schemes": {
+      "background-1": {
+        "settings": {}
+      },
+      "background-2": {
+        "settings": {}
+      },
+      "inverse": {
+        "settings": {}
+      },
+      "accent": {
+        "settings": {}
+      },
+      "scheme-5": {
+        "settings": {}
+      },
+      "scheme-6": {
+        "settings": {}
+      },
+      "scheme-7": {
+        "settings": {}
+      },
+      "scheme-8": {
+        "settings": {}
+      },
+      "scheme-9": {
+        "settings": {}
+      },
+      "scheme-10": {
+        "settings": {}
+      }
+    }
+  }
 }

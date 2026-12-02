@@ -15,7 +15,7 @@
   "sections": {
     "header": {
       "settings": {
-        "show_country_selector": true
+        "show_country_selector": false
       },
       "blocks": {}
     }

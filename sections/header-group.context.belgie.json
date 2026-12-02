@@ -12,5 +12,12 @@
     "market": "belgie"
   },
   "parent": "header-group.json",
-  "sections": {}
+  "sections": {
+    "header": {
+      "settings": {
+        "show_country_selector": true
+      },
+      "blocks": {}
+    }
+  }
 }
